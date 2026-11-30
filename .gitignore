@@ -97,3 +97,6 @@ doc/*.toc
 
 # Dune
 IMITATOR.opam
+
+# Lean
+lean/.lake
